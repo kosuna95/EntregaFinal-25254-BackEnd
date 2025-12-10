@@ -1,0 +1,1 @@
+package com.trg.tienda3d.api.repo; import com.trg.tienda3d.api.model.Product; import org.springframework.data.jpa.repository.JpaRepository; import java.util.*; public interface ProductRepository extends JpaRepository<Product,Long>{ List<Product> findByNameContainingIgnoreCase(String q);}

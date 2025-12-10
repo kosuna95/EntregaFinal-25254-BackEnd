@@ -1,0 +1,1 @@
+package com.trg.tienda3d.api.service; import org.springframework.beans.factory.annotation.Value; import org.springframework.stereotype.Service; @Service public class ExchangeService { @Value("${app.exchange.ars-per-usd:1500}") private double arsPerUsd; public double arsToUsd(double ars){ return ars/arsPerUsd; } public double getArsPerUsd(){return arsPerUsd;} }
